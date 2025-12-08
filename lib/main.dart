@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter_application_3/developer_page.dart';
 import 'package:flutter_application_3/homepage.dart';
+import 'package:flutter_application_3/imageslider.dart';
+import 'package:flutter_application_3/instagram.dart';
 import 'package:flutter_application_3/product_page.dart';
 
 void main() {
@@ -17,9 +20,11 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(primarySwatch: Colors.blue),
       initialRoute: '/',
       routes: {
-        '/': (context) => const HomePage(title: 'Home'),
+        '/': (context) => const Home(),
         '/product': (context) => const ProductPage(title: 'Product'),
         '/developer': (context) => DeveloperPage(),
+        '/imageslider': (context) => Imageslider(),
+        '/Instagram': (context) => Instagram(),
       },
     );
   }
